@@ -1,0 +1,243 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:19:28,815 [    INFO] Validating 210 files
+2026-12-15 02:19:39,047 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:39,055 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:39,227 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:39,536 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:39,660 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:40,140 [    INFO] [1/210] sub-an063/sub-an063_ses-20150212_obj-175nvqu.nwb: 2 issues
+2026-12-15 02:19:40,166 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:40,260 [    INFO] [2/210] sub-an063/sub-an063_ses-20150212_obj-20zoqo.nwb: 2 issues
+2026-12-15 02:19:40,304 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:40,410 [    INFO] [3/210] sub-an063/sub-an063_ses-20150212_obj-1m4d9zo.nwb: 2 issues
+2026-12-15 02:19:40,721 [    INFO] [4/210] sub-an063/sub-an063_ses-20150209_obj-11bsnmh.nwb: 2 issues
+2026-12-15 02:19:40,781 [    INFO] [5/210] sub-an063/sub-an063_ses-20150209_obj-kmhsto.nwb: 2 issues
+2026-12-15 02:19:40,982 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:19:41,054 [    INFO] [6/210] sub-an063/sub-an063_ses-20150212_obj-1oev14d.nwb: 2 issues
+2026-12-15 02:19:41,274 [    INFO] [7/210] sub-an063/sub-an063_ses-20150203_obj-2xsvq9.nwb: 2 issues
+2026-12-15 02:19:42,691 [    INFO] [8/210] sub-an063/sub-an063_ses-20150202_obj-5dkous.nwb: 2 issues
+2026-12-15 02:19:42,902 [    INFO] [9/210] sub-an063/sub-an063_ses-20150206_obj-1a5kxg1.nwb: 2 issues
+2026-12-15 02:19:43,420 [    INFO] [10/210] sub-an063/sub-an063_ses-20150204_obj-xxcliq.nwb: 2 issues
+2026-12-15 02:19:45,566 [    INFO] [11/210] sub-an063/sub-an063_ses-20150206_obj-18cr6bf.nwb: 2 issues
+2026-12-15 02:19:48,353 [    INFO] [12/210] sub-an063/sub-an063_ses-20150209_obj-1gjcsui.nwb: 2 issues
+2026-12-15 02:19:48,866 [    INFO] [13/210] sub-an063/sub-an063_ses-20150212_obj-ras7d.nwb: 2 issues
+2026-12-15 02:19:49,088 [    INFO] [14/210] sub-an063/sub-an063_ses-20150203_obj-14s3793.nwb: 2 issues
+2026-12-15 02:19:49,181 [    INFO] [15/210] sub-an063/sub-an063_ses-20150202_obj-1hqhbp5.nwb: 2 issues
+2026-12-15 02:19:49,191 [    INFO] [16/210] sub-an063/sub-an063_ses-20150202_obj-h8f1ho.nwb: 2 issues
+2026-12-15 02:19:49,484 [    INFO] [17/210] sub-an063/sub-an063_ses-20150206_obj-8tb17u.nwb: 2 issues
+2026-12-15 02:19:49,915 [    INFO] [18/210] sub-an063/sub-an063_ses-20150203_obj-1i2x5ud.nwb: 2 issues
+2026-12-15 02:19:50,759 [    INFO] [19/210] sub-an063/sub-an063_ses-20150206_obj-1bn4h5y.nwb: 2 issues
+2026-12-15 02:19:51,051 [    INFO] [20/210] sub-an063/sub-an063_ses-20150209_obj-1tsiylt.nwb: 2 issues
+2026-12-15 02:19:53,119 [    INFO] [21/210] sub-an063/sub-an063_ses-20150204_obj-vr71qv.nwb: 2 issues
+2026-12-15 02:19:53,389 [    INFO] [22/210] sub-an063/sub-an063_ses-20150212_obj-skiwgj.nwb: 2 issues
+2026-12-15 02:19:53,512 [    INFO] [23/210] sub-an063/sub-an063_ses-20150202_obj-suummr.nwb: 2 issues
+2026-12-15 02:19:53,636 [    INFO] [24/210] sub-an063/sub-an063_ses-20150203_obj-nooo5m.nwb: 2 issues
+2026-12-15 02:19:53,927 [    INFO] [25/210] sub-an063/sub-an063_ses-20150212_obj-1o5futo.nwb: 2 issues
+2026-12-15 02:19:54,408 [    INFO] [26/210] sub-an063/sub-an063_ses-20150206_obj-1vblayf.nwb: 2 issues
+2026-12-15 02:19:54,562 [    INFO] [27/210] sub-an063/sub-an063_ses-20150209_obj-1aj2i7o.nwb: 2 issues
+2026-12-15 02:19:55,953 [    INFO] [28/210] sub-an063/sub-an063_ses-20150206_obj-p1fs4e.nwb: 2 issues
+2026-12-15 02:19:56,141 [    INFO] [29/210] sub-an063/sub-an063_ses-20150203_obj-o3a2bp.nwb: 2 issues
+2026-12-15 02:19:56,661 [    INFO] [30/210] sub-an063/sub-an063_ses-20150202_obj-1wsavki.nwb: 2 issues
+2026-12-15 02:19:57,668 [    INFO] [31/210] sub-an063/sub-an063_ses-20150212_obj-6qmdsc.nwb: 2 issues
+2026-12-15 02:19:58,843 [    INFO] [32/210] sub-an063/sub-an063_ses-20150204_obj-1fndaqz.nwb: 2 issues
+2026-12-15 02:19:59,351 [    INFO] [33/210] sub-an063/sub-an063_ses-20150209_obj-1grkv6m.nwb: 2 issues
+2026-12-15 02:19:59,359 [    INFO] [34/210] sub-an063/sub-an063_ses-20150206_obj-ugeg07.nwb: 2 issues
+2026-12-15 02:19:59,417 [    INFO] [35/210] sub-an063/sub-an063_ses-20150209_obj-1tztuv4.nwb: 2 issues
+2026-12-15 02:19:59,464 [    INFO] [36/210] sub-an063/sub-an063_ses-20150204_obj-1383d52.nwb: 2 issues
+2026-12-15 02:19:59,598 [    INFO] [37/210] sub-an063/sub-an063_ses-20150202_obj-1dka5up.nwb: 2 issues
+2026-12-15 02:19:59,825 [    INFO] [38/210] sub-an063/sub-an063_ses-20150206_obj-zzwpbf.nwb: 2 issues
+2026-12-15 02:20:00,612 [    INFO] [39/210] sub-an063/sub-an063_ses-20150209_obj-2zeyhf.nwb: 2 issues
+2026-12-15 02:20:01,682 [    INFO] [40/210] sub-an063/sub-an063_ses-20150203_obj-14mczjs.nwb: 2 issues
+2026-12-15 02:20:02,241 [    INFO] [41/210] sub-an044/sub-an044_ses-20141009_obj-95ec2k.nwb: 2 issues
+2026-12-15 02:20:02,947 [    INFO] [42/210] sub-an044/sub-an044_ses-20140922_obj-1d5hp9g.nwb: 2 issues
+2026-12-15 02:20:03,060 [    INFO] [43/210] sub-an044/sub-an044_ses-20141006_obj-8y1chr.nwb: 2 issues
+2026-12-15 02:20:03,309 [    INFO] [44/210] sub-an044/sub-an044_ses-20140915_obj-leuiw7.nwb: 2 issues
+2026-12-15 02:20:03,369 [    INFO] [45/210] sub-an044/sub-an044_ses-20140930_obj-5gl851.nwb: 2 issues
+2026-12-15 02:20:03,955 [    INFO] [46/210] sub-an044/sub-an044_ses-20140922_obj-1ofupaz.nwb: 2 issues
+2026-12-15 02:20:05,409 [    INFO] [47/210] sub-an044/sub-an044_ses-20140923_obj-wl7oh.nwb: 2 issues
+2026-12-15 02:20:05,543 [    INFO] [48/210] sub-an044/sub-an044_ses-20140925_obj-1d3ze6d.nwb: 2 issues
+2026-12-15 02:20:08,203 [    INFO] [49/210] sub-an044/sub-an044_ses-20140929_obj-3fi722.nwb: 2 issues
+2026-12-15 02:20:08,469 [    INFO] [50/210] sub-an044/sub-an044_ses-20140929_obj-1vm7imw.nwb: 2 issues
+2026-12-15 02:20:08,500 [    INFO] [51/210] sub-an044/sub-an044_ses-20140922_obj-1sihl7p.nwb: 2 issues
+2026-12-15 02:20:08,577 [    INFO] [52/210] sub-an044/sub-an044_ses-20141008_obj-pj86z6.nwb: 2 issues
+2026-12-15 02:20:08,903 [    INFO] [53/210] sub-an044/sub-an044_ses-20140929_obj-11h2y8j.nwb: 2 issues
+2026-12-15 02:20:09,070 [    INFO] [54/210] sub-an044/sub-an044_ses-20140929_obj-fr88k9.nwb: 2 issues
+2026-12-15 02:20:09,166 [    INFO] [55/210] sub-an044/sub-an044_ses-20140929_obj-1ws5y5u.nwb: 2 issues
+2026-12-15 02:20:09,224 [    INFO] [56/210] sub-an044/sub-an044_ses-20140930_obj-rauxs0.nwb: 2 issues
+2026-12-15 02:20:11,181 [    INFO] [57/210] sub-an044/sub-an044_ses-20141008_obj-2fqd7d.nwb: 2 issues
+2026-12-15 02:20:11,464 [    INFO] [58/210] sub-an044/sub-an044_ses-20140915_obj-1m3ozjr.nwb: 2 issues
+2026-12-15 02:20:11,764 [    INFO] [59/210] sub-an044/sub-an044_ses-20140921_obj-izm82o.nwb: 2 issues
+2026-12-15 02:20:11,803 [    INFO] [60/210] sub-an044/sub-an044_ses-20140923_obj-7yvntr.nwb: 2 issues
+2026-12-15 02:20:11,896 [    INFO] [61/210] sub-an044/sub-an044_ses-20140921_obj-1k0cq9z.nwb: 2 issues
+2026-12-15 02:20:12,036 [    INFO] [62/210] sub-an044/sub-an044_ses-20141009_obj-1smq5mn.nwb: 2 issues
+2026-12-15 02:20:12,272 [    INFO] [63/210] sub-an044/sub-an044_ses-20141009_obj-bihpoy.nwb: 2 issues
+2026-12-15 02:20:14,123 [    INFO] [64/210] sub-an044/sub-an044_ses-20140922_obj-1s9ir2j.nwb: 2 issues
+2026-12-15 02:20:14,185 [    INFO] [65/210] sub-an044/sub-an044_ses-20141009_obj-n039k0.nwb: 2 issues
+2026-12-15 02:20:15,151 [    INFO] [66/210] sub-an044/sub-an044_ses-20140915_obj-q34v38.nwb: 2 issues
+2026-12-15 02:20:15,201 [    INFO] [67/210] sub-an044/sub-an044_ses-20141006_obj-3s9x4i.nwb: 2 issues
+2026-12-15 02:20:16,472 [    INFO] [68/210] sub-an044/sub-an044_ses-20140930_obj-ebi18k.nwb: 2 issues
+2026-12-15 02:20:16,495 [    INFO] [69/210] sub-an044/sub-an044_ses-20141006_obj-axqpak.nwb: 2 issues
+2026-12-15 02:20:17,028 [    INFO] [70/210] sub-an044/sub-an044_ses-20140925_obj-1eikwlf.nwb: 2 issues
+2026-12-15 02:20:17,262 [    INFO] [71/210] sub-an044/sub-an044_ses-20140921_obj-119qa5e.nwb: 2 issues
+2026-12-15 02:20:18,190 [    INFO] [72/210] sub-an044/sub-an044_ses-20140915_obj-11nnwuf.nwb: 2 issues
+2026-12-15 02:20:21,171 [    INFO] [73/210] sub-an044/sub-an044_ses-20140922_obj-1w8xwi.nwb: 2 issues
+2026-12-15 02:20:21,262 [    INFO] [74/210] sub-an044/sub-an044_ses-20140922_obj-3pn8ni.nwb: 2 issues
+2026-12-15 02:20:21,404 [    INFO] [75/210] sub-an044/sub-an044_ses-20140921_obj-14vdgsa.nwb: 2 issues
+2026-12-15 02:20:21,464 [    INFO] [76/210] sub-an044/sub-an044_ses-20141006_obj-1c15qeb.nwb: 2 issues
+2026-12-15 02:20:21,662 [    INFO] [77/210] sub-an044/sub-an044_ses-20140925_obj-kt2npb.nwb: 2 issues
+2026-12-15 02:20:22,426 [    INFO] [78/210] sub-an044/sub-an044_ses-20141008_obj-l21tog.nwb: 2 issues
+2026-12-15 02:20:23,922 [    INFO] [79/210] sub-an044/sub-an044_ses-20140930_obj-1ibzdpl.nwb: 2 issues
+2026-12-15 02:20:25,175 [    INFO] [80/210] sub-an044/sub-an044_ses-20140923_obj-1o335up.nwb: 2 issues
+2026-12-15 02:20:28,316 [    INFO] [81/210] sub-an044/sub-an044_ses-20140930_obj-e1gnwj.nwb: 2 issues
+2026-12-15 02:20:28,331 [    INFO] [82/210] sub-an044/sub-an044_ses-20140923_obj-1dugu0v.nwb: 2 issues
+2026-12-15 02:20:28,495 [    INFO] [83/210] sub-an044/sub-an044_ses-20140923_obj-1sinakg.nwb: 2 issues
+2026-12-15 02:20:28,699 [    INFO] [84/210] sub-an044/sub-an044_ses-20140930_obj-o3x4z9.nwb: 2 issues
+2026-12-15 02:20:28,858 [    INFO] [85/210] sub-an044/sub-an044_ses-20140925_obj-ymo12z.nwb: 2 issues
+2026-12-15 02:20:28,909 [    INFO] [86/210] sub-an044/sub-an044_ses-20141008_obj-1n07k9l.nwb: 2 issues
+2026-12-15 02:20:29,123 [    INFO] [87/210] sub-an044/sub-an044_ses-20140929_obj-s744ar.nwb: 2 issues
+2026-12-15 02:20:30,690 [    INFO] [88/210] sub-an044/sub-an044_ses-20140923_obj-mcllak.nwb: 2 issues
+2026-12-15 02:20:31,581 [    INFO] [89/210] sub-an044/sub-an044_ses-20141006_obj-o4unoi.nwb: 2 issues
+2026-12-15 02:20:31,928 [    INFO] [90/210] sub-an044/sub-an044_ses-20141006_obj-n18815.nwb: 2 issues
+2026-12-15 02:20:32,210 [    INFO] [91/210] sub-an044/sub-an044_ses-20141008_obj-1opyyg3.nwb: 2 issues
+2026-12-15 02:20:32,256 [    INFO] [92/210] sub-an044/sub-an044_ses-20140930_obj-b4l53g.nwb: 2 issues
+2026-12-15 02:20:32,352 [    INFO] [93/210] sub-an044/sub-an044_ses-20141008_obj-v2ju38.nwb: 2 issues
+2026-12-15 02:20:32,464 [    INFO] [94/210] sub-an044/sub-an044_ses-20140930_obj-1vd1ono.nwb: 2 issues
+2026-12-15 02:20:34,102 [    INFO] [95/210] sub-an043/sub-an043_ses-20140908_obj-17261dm.nwb: 2 issues
+2026-12-15 02:20:34,544 [    INFO] [96/210] sub-an043/sub-an043_ses-20140908_obj-1zuk1g.nwb: 2 issues
+2026-12-15 02:20:35,057 [    INFO] [97/210] sub-an043/sub-an043_ses-20140909_obj-6vitlx.nwb: 2 issues
+2026-12-15 02:20:35,191 [    INFO] [98/210] sub-an043/sub-an043_ses-20140908_obj-1cpobhp.nwb: 2 issues
+2026-12-15 02:20:35,305 [    INFO] [99/210] sub-an043/sub-an043_ses-20140908_obj-1fcrvgw.nwb: 2 issues
+2026-12-15 02:20:35,519 [    INFO] [100/210] sub-an043/sub-an043_ses-20140904_obj-1vojhi0.nwb: 2 issues
+2026-12-15 02:20:35,652 [    INFO] [101/210] sub-an043/sub-an043_ses-20140909_obj-ebvhu3.nwb: 2 issues
+2026-12-15 02:20:35,842 [    INFO] [102/210] sub-an043/sub-an043_ses-20140909_obj-8wwv6n.nwb: 2 issues
+2026-12-15 02:20:36,863 [    INFO] [103/210] sub-an043/sub-an043_ses-20140909_obj-1k5ijvj.nwb: 2 issues
+2026-12-15 02:20:38,091 [    INFO] [104/210] sub-an043/sub-an043_ses-20140909_obj-27temj.nwb: 2 issues
+2026-12-15 02:20:38,548 [    INFO] [105/210] sub-an043/sub-an043_ses-20140904_obj-1psv4mm.nwb: 2 issues
+2026-12-15 02:20:38,750 [    INFO] [106/210] sub-an043/sub-an043_ses-20140909_obj-1fdkmhk.nwb: 2 issues
+2026-12-15 02:20:38,885 [    INFO] [107/210] sub-an043/sub-an043_ses-20140908_obj-1btu7t9.nwb: 2 issues
+2026-12-15 02:20:39,031 [    INFO] [108/210] sub-an043/sub-an043_ses-20140908_obj-8cuvgs.nwb: 2 issues
+2026-12-15 02:20:39,299 [    INFO] [109/210] sub-an043/sub-an043_ses-20140904_obj-1d9fyha.nwb: 2 issues
+2026-12-15 02:20:39,371 [    INFO] [110/210] sub-an043/sub-an043_ses-20140909_obj-rgbsj.nwb: 2 issues
+2026-12-15 02:20:40,167 [    INFO] [111/210] sub-an043/sub-an043_ses-20140904_obj-1uzd0hi.nwb: 2 issues
+2026-12-15 02:20:41,494 [    INFO] [112/210] sub-an043/sub-an043_ses-20140909_obj-1pwrzqn.nwb: 2 issues
+2026-12-15 02:20:41,893 [    INFO] [113/210] sub-an064/sub-an064_ses-20150214_obj-m0p9h2.nwb: 2 issues
+2026-12-15 02:20:42,158 [    INFO] [114/210] sub-an064/sub-an064_ses-20150219_obj-13qmtvu.nwb: 2 issues
+2026-12-15 02:20:42,403 [    INFO] [115/210] sub-an064/sub-an064_ses-20150214_obj-1uq8gph.nwb: 2 issues
+2026-12-15 02:20:42,502 [    INFO] [116/210] sub-an064/sub-an064_ses-20150211_obj-1kfygix.nwb: 2 issues
+2026-12-15 02:20:42,514 [    INFO] [117/210] sub-an064/sub-an064_ses-20150214_obj-tkzaq9.nwb: 2 issues
+2026-12-15 02:20:43,195 [    INFO] [118/210] sub-an064/sub-an064_ses-20150210_obj-n49zw2.nwb: 2 issues
+2026-12-15 02:20:43,963 [    INFO] [119/210] sub-an064/sub-an064_ses-20150215_obj-13n6cgr.nwb: 2 issues
+2026-12-15 02:20:45,038 [    INFO] [120/210] sub-an064/sub-an064_ses-20150210_obj-kschv7.nwb: 2 issues
+2026-12-15 02:20:45,141 [    INFO] [121/210] sub-an064/sub-an064_ses-20150211_obj-128cdly.nwb: 2 issues
+2026-12-15 02:20:45,344 [    INFO] [122/210] sub-an064/sub-an064_ses-20150215_obj-xwwd89.nwb: 2 issues
+2026-12-15 02:20:45,653 [    INFO] [123/210] sub-an064/sub-an064_ses-20150217_obj-13djtqs.nwb: 2 issues
+2026-12-15 02:20:46,393 [    INFO] [124/210] sub-an064/sub-an064_ses-20150214_obj-13brclo.nwb: 2 issues
+2026-12-15 02:20:46,507 [    INFO] [125/210] sub-an064/sub-an064_ses-20150214_obj-73aw2e.nwb: 2 issues
+2026-12-15 02:20:46,773 [    INFO] [126/210] sub-an064/sub-an064_ses-20150215_obj-14nk5c6.nwb: 2 issues
+2026-12-15 02:20:47,973 [    INFO] [127/210] sub-an064/sub-an064_ses-20150211_obj-b3siem.nwb: 2 issues
+2026-12-15 02:20:48,291 [    INFO] [128/210] sub-an064/sub-an064_ses-20150217_obj-uznjlg.nwb: 2 issues
+2026-12-15 02:20:48,431 [    INFO] [129/210] sub-an064/sub-an064_ses-20150215_obj-1hxj4v2.nwb: 2 issues
+2026-12-15 02:20:48,510 [    INFO] [130/210] sub-an064/sub-an064_ses-20150217_obj-tjo18o.nwb: 2 issues
+2026-12-15 02:20:48,569 [    INFO] [131/210] sub-an064/sub-an064_ses-20150215_obj-1tihbq0.nwb: 2 issues
+2026-12-15 02:20:49,254 [    INFO] [132/210] sub-an064/sub-an064_ses-20150214_obj-m80g1l.nwb: 2 issues
+2026-12-15 02:20:49,603 [    INFO] [133/210] sub-an064/sub-an064_ses-20150215_obj-1qo84eo.nwb: 2 issues
+2026-12-15 02:20:51,058 [    INFO] [134/210] sub-an064/sub-an064_ses-20150219_obj-1bs8vhv.nwb: 2 issues
+2026-12-15 02:20:51,533 [    INFO] [135/210] sub-an064/sub-an064_ses-20150217_obj-3i7d54.nwb: 2 issues
+2026-12-15 02:20:51,750 [    INFO] [136/210] sub-an064/sub-an064_ses-20150211_obj-13oug0a.nwb: 2 issues
+2026-12-15 02:20:51,752 [    INFO] [137/210] sub-an064/sub-an064_ses-20150211_obj-18i0d18.nwb: 2 issues
+2026-12-15 02:20:52,056 [    INFO] [138/210] sub-an064/sub-an064_ses-20150219_obj-zy8v7t.nwb: 2 issues
+2026-12-15 02:20:52,143 [    INFO] [139/210] sub-an064/sub-an064_ses-20150211_obj-e6wfj1.nwb: 2 issues
+2026-12-15 02:20:52,327 [    INFO] [140/210] sub-an064/sub-an064_ses-20150214_obj-4lo4te.nwb: 2 issues
+2026-12-15 02:20:52,825 [    INFO] [141/210] sub-an064/sub-an064_ses-20150210_obj-rkekbv.nwb: 2 issues
+2026-12-15 02:20:54,135 [    INFO] [142/210] sub-an064/sub-an064_ses-20150215_obj-3kkm1e.nwb: 2 issues
+2026-12-15 02:20:54,971 [    INFO] [143/210] sub-an064/sub-an064_ses-20150219_obj-o0oo82.nwb: 2 issues
+2026-12-15 02:20:55,031 [    INFO] [144/210] sub-an064/sub-an064_ses-20150215_obj-2gb5dd.nwb: 2 issues
+2026-12-15 02:20:55,589 [    INFO] [145/210] sub-an064/sub-an064_ses-20150214_obj-sgph6u.nwb: 2 issues
+2026-12-15 02:20:55,879 [    INFO] [146/210] sub-an064/sub-an064_ses-20150215_obj-ply14z.nwb: 2 issues
+2026-12-15 02:20:55,922 [    INFO] [147/210] sub-an064/sub-an064_ses-20150215_obj-1y6uoix.nwb: 2 issues
+2026-12-15 02:20:56,303 [    INFO] [148/210] sub-an064/sub-an064_ses-20150210_obj-pg3siu.nwb: 2 issues
+2026-12-15 02:20:56,896 [    INFO] [149/210] sub-an064/sub-an064_ses-20150217_obj-v260n7.nwb: 2 issues
+2026-12-15 02:20:57,265 [    INFO] [150/210] sub-an064/sub-an064_ses-20150219_obj-hid9x0.nwb: 2 issues
+2026-12-15 02:20:57,771 [    INFO] [151/210] sub-an064/sub-an064_ses-20150217_obj-1oad954.nwb: 2 issues
+2026-12-15 02:20:57,972 [    INFO] [152/210] sub-an064/sub-an064_ses-20150219_obj-18v1u0u.nwb: 2 issues
+2026-12-15 02:20:58,339 [    INFO] [153/210] sub-an066/sub-an066_ses-20150206_obj-1mu1jmc.nwb: 2 issues
+2026-12-15 02:20:58,974 [    INFO] [154/210] sub-an066/sub-an066_ses-20150206_obj-10arvlt.nwb: 2 issues
+2026-12-15 02:21:00,428 [    INFO] [155/210] sub-an066/sub-an066_ses-20150206_obj-16dlnt9.nwb: 2 issues
+2026-12-15 02:21:00,462 [    INFO] [156/210] sub-an066/sub-an066_ses-20150206_obj-m7h1bm.nwb: 2 issues
+2026-12-15 02:21:01,088 [    INFO] [157/210] sub-an066/sub-an066_ses-20150211_obj-f0ajmr.nwb: 2 issues
+2026-12-15 02:21:01,265 [    INFO] [158/210] sub-an066/sub-an066_ses-20150206_obj-1aavzhx.nwb: 2 issues
+2026-12-15 02:21:01,286 [    INFO] [159/210] sub-an066/sub-an066_ses-20150206_obj-d6420e.nwb: 2 issues
+2026-12-15 02:21:02,032 [    INFO] [160/210] sub-an066/sub-an066_ses-20150211_obj-1j0mnta.nwb: 2 issues
+2026-12-15 02:21:02,116 [    INFO] [161/210] sub-an066/sub-an066_ses-20150206_obj-52hco0.nwb: 2 issues
+2026-12-15 02:21:02,324 [    INFO] [162/210] sub-an066/sub-an066_ses-20150211_obj-1uyc237.nwb: 2 issues
+2026-12-15 02:21:04,105 [    INFO] [163/210] sub-an066/sub-an066_ses-20150205_obj-1oq8r0h.nwb: 2 issues
+2026-12-15 02:21:05,492 [    INFO] [164/210] sub-an041/sub-an041_ses-20140826_obj-1mwtqg6.nwb: 2 issues
+2026-12-15 02:21:05,602 [    INFO] [165/210] sub-an041/sub-an041_ses-20140827_obj-1p56f6o.nwb: 2 issues
+2026-12-15 02:21:05,625 [    INFO] [166/210] sub-an066/sub-an066_ses-20150205_obj-1dwc8hk.nwb: 2 issues
+2026-12-15 02:21:05,854 [    INFO] [167/210] sub-an041/sub-an041_ses-20140903_obj-11gzsau.nwb: 2 issues
+2026-12-15 02:21:06,033 [    INFO] [168/210] sub-an041/sub-an041_ses-20140903_obj-hif3fj.nwb: 2 issues
+2026-12-15 02:21:06,084 [    INFO] [169/210] sub-an066/sub-an066_ses-20150206_obj-1suwa9k.nwb: 2 issues
+2026-12-15 02:21:07,191 [    INFO] [170/210] sub-an041/sub-an041_ses-20140826_obj-9afqt.nwb: 2 issues
+2026-12-15 02:21:07,772 [    INFO] [171/210] sub-an066/sub-an066_ses-20150211_obj-hssdpk.nwb: 2 issues
+2026-12-15 02:21:10,267 [    INFO] [172/210] sub-an041/sub-an041_ses-20140823_obj-m2u696.nwb: 2 issues
+2026-12-15 02:21:10,818 [    INFO] [173/210] sub-an041/sub-an041_ses-20140903_obj-pk9qdj.nwb: 2 issues
+2026-12-15 02:21:11,088 [    INFO] [174/210] sub-an041/sub-an041_ses-20140827_obj-1jai2xh.nwb: 2 issues
+2026-12-15 02:21:11,882 [    INFO] [175/210] sub-an041/sub-an041_ses-20140827_obj-fcd5is.nwb: 2 issues
+2026-12-15 02:21:11,898 [    INFO] [176/210] sub-an041/sub-an041_ses-20140823_obj-5qbi06.nwb: 2 issues
+2026-12-15 02:21:12,730 [    INFO] [177/210] sub-an041/sub-an041_ses-20140825_obj-kghsci.nwb: 2 issues
+2026-12-15 02:21:13,008 [    INFO] [178/210] sub-an041/sub-an041_ses-20140827_obj-vooo3f.nwb: 2 issues
+2026-12-15 02:21:14,757 [    INFO] [179/210] sub-an041/sub-an041_ses-20140826_obj-1q44jv8.nwb: 2 issues
+2026-12-15 02:21:14,856 [    INFO] [180/210] sub-an041/sub-an041_ses-20140825_obj-a0owv2.nwb: 2 issues
+2026-12-15 02:21:15,886 [    INFO] [181/210] sub-an041/sub-an041_ses-20140903_obj-8nvb63.nwb: 2 issues
+2026-12-15 02:21:15,996 [    INFO] [182/210] sub-an041/sub-an041_ses-20140825_obj-tu036r.nwb: 2 issues
+2026-12-15 02:21:17,573 [    INFO] [183/210] sub-an041/sub-an041_ses-20140903_obj-159kgs2.nwb: 2 issues
+2026-12-15 02:21:17,754 [    INFO] [184/210] sub-an041/sub-an041_ses-20140826_obj-1i6sh43.nwb: 2 issues
+2026-12-15 02:21:17,774 [    INFO] [185/210] sub-an041/sub-an041_ses-20140827_obj-5qz3iv.nwb: 2 issues
+2026-12-15 02:21:19,389 [    INFO] [186/210] sub-an041/sub-an041_ses-20140903_obj-cpozn5.nwb: 2 issues
+2026-12-15 02:21:19,458 [    INFO] [187/210] sub-an041/sub-an041_ses-20140903_obj-1ovbun9.nwb: 2 issues
+2026-12-15 02:21:19,501 [    INFO] [188/210] sub-an041/sub-an041_ses-20140826_obj-4sg0j7.nwb: 2 issues
+2026-12-15 02:21:19,553 [    INFO] [189/210] sub-an041/sub-an041_ses-20140827_obj-1gtn1pi.nwb: 2 issues
+2026-12-15 02:21:19,671 [    INFO] [190/210] sub-an041/sub-an041_ses-20140823_obj-c486zn.nwb: 2 issues
+2026-12-15 02:21:20,630 [    INFO] [191/210] sub-an041/sub-an041_ses-20140826_obj-1k8h9e8.nwb: 2 issues
+2026-12-15 02:21:21,225 [    INFO] [192/210] sub-an041/sub-an041_ses-20140903_obj-1lyfq5m.nwb: 2 issues
+2026-12-15 02:21:21,883 [    INFO] [193/210] sub-an041/sub-an041_ses-20140823_obj-9l0ag0.nwb: 2 issues
+2026-12-15 02:21:22,365 [    INFO] [194/210] sub-an041/sub-an041_ses-20140903_obj-1ufzyhq.nwb: 2 issues
+2026-12-15 02:21:22,976 [    INFO] [195/210] sub-an041/sub-an041_ses-20140826_obj-1hrk62p.nwb: 2 issues
+2026-12-15 02:21:23,003 [    INFO] [196/210] sub-an041/sub-an041_ses-20140821_obj-17pzgym.nwb: 2 issues
+2026-12-15 02:21:23,197 [    INFO] [197/210] sub-an041/sub-an041_ses-20140826_obj-16dkvj5.nwb: 2 issues
+2026-12-15 02:21:23,679 [    INFO] [198/210] sub-an041/sub-an041_ses-20140903_obj-6pdvnd.nwb: 2 issues
+2026-12-15 02:21:24,712 [    INFO] [199/210] sub-an041/sub-an041_ses-20140825_obj-1k6balg.nwb: 2 issues
+2026-12-15 02:21:24,985 [    INFO] [200/210] sub-an041/sub-an041_ses-20140903_obj-1teaczs.nwb: 2 issues
+2026-12-15 02:21:25,282 [    INFO] [201/210] sub-an041/sub-an041_ses-20140827_obj-dfhd5h.nwb: 2 issues
+2026-12-15 02:21:25,893 [    INFO] [202/210] sub-an041/sub-an041_ses-20140826_obj-1jgvhk8.nwb: 2 issues
+2026-12-15 02:21:26,233 [    INFO] [203/210] sub-an041/sub-an041_ses-20140825_obj-mqj7rw.nwb: 2 issues
+2026-12-15 02:21:26,421 [    INFO] [204/210] sub-an041/sub-an041_ses-20140823_obj-6xh5s8.nwb: 2 issues
+2026-12-15 02:21:28,262 [    INFO] [205/210] sub-an041/sub-an041_ses-20140827_obj-134wql9.nwb: 2 issues
+2026-12-15 02:21:28,992 [    INFO] [206/210] sub-an041/sub-an041_ses-20140821_obj-jpt9d0.nwb: 2 issues
+2026-12-15 02:21:29,002 [    INFO] [207/210] sub-an041/sub-an041_ses-20140903_obj-pfpcjq.nwb: 2 issues
+2026-12-15 02:21:29,076 [    INFO] [208/210] sub-an041/sub-an041_ses-20140826_obj-1bb5khy.nwb: 2 issues
+2026-12-15 02:21:29,642 [    INFO] [209/210] sub-an041/sub-an041_ses-20140823_obj-14abxhj.nwb: 2 issues
+2026-12-15 02:21:29,650 [    INFO] [210/210] sub-an041/sub-an041_ses-20140825_obj-w5c8hn.nwb: 2 issues
+2026-12-15 02:21:30,933 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 630
+By severity:
+  ERROR: 210
+  WARNING: 210
+  INFO: 210
+By validator:
+  nwbinspector: 420
+  dandi: 210
+By standard:
+  N/A: 420
+  DANDI-LAYOUT: 210
+2026-12-15 02:21:30,934 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.19.26Z-3925.log
+2026-12-15 02:21:31,633 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.21.31Z-50136.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
